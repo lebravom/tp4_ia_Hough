@@ -142,7 +142,7 @@ def visualizar_resultados(img, acumulador, thetas, rhos, lineas):
     
     # Marcar líneas detectadas en el espacio de Hough
     for rho, theta, votos in lineas:
-        axes[1].plot(np.rad2deg(theta), rho, 'cx', markersize=12, markeredgewidth=3)
+        axes[1].plot(np.rad2deg(theta), rho, 'cx', markersize=20, markeredgewidth=3)
     
     # Imagen con líneas detectadas
     axes[2].imshow(img, cmap='gray')
